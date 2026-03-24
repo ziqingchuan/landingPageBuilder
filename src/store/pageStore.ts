@@ -514,7 +514,7 @@ export const usePageStore = create<PageStore>((set, get) => ({
   exportCode: () => {
     const { pageConfig } = get();
     
-    const modulesHtml = pageConfig.modules.map(m => m.html).join('\n');
+    // const modulesHtml = pageConfig.modules.map(m => m.html).join('\n');
     const modulesCss = pageConfig.modules.map(m => m.css).join('\n');
     
     // 生成事件处理 JS
